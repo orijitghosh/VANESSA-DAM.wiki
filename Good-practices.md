@@ -1,3 +1,4 @@
+<div style="text-align: justify">
 # A few notes on good practices while using VANESSA.
 
 Different periodogram methods employed in VANESSA are useful for different kinds of activity data.  These are
@@ -13,3 +14,4 @@ VANESSA mostly does all calculations internally without asking from inputs from 
 VANESSA also provides the users a plethora of customizable plotting options. Majorly, the plots are distributed in two categories – individual plots and average plots. On the time axis, the plots have two categories – across days and averaged over days. While for publication purposes, plots averaged over individuals and days are used, individual plots across days give much detailed view of your data. You can easily spot anomalies in individual data than plots which have been averaged over individuals. VANESSA automatically detects and deletes spurious readings after death of individuals, so compared to other tools, the sources of random spikes in data is much lower. VANESSA-DAM-SA additionally plots all measurements (sleep amount, bout details – violin plots) day-wise to enable users look at differences across days as many sleep studies require examination of day-to-day changes in different parameters. An upcoming update will also enable users plot these measurements after averaging across days.
 
 All these data are also available for download as CSV files to users so users can do statistics on their data and plot using their favorite plotting system.
+</div>
